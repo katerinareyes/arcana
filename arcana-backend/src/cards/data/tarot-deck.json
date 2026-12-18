@@ -1,0 +1,200 @@
+[
+  {
+    "id": "the-fool",
+    "name": "El Loco",
+    "arcana": "major",
+    "number": 0,
+    "keywords": ["nuevos comienzos", "espontaneidad", "inocencia"],
+    "upright": "Nuevos comienzos, espontaneidad, espíritu libre y confianza en el camino que se abre. Un salto de fe hacia lo desconocido.",
+    "reversed": "Imprudencia, ingenuidad, miedo a arriesgarse y decisiones tomadas sin pensar en las consecuencias."
+  },
+  {
+    "id": "the-magician",
+    "name": "El Mago",
+    "arcana": "major",
+    "number": 1,
+    "keywords": ["manifestación", "voluntad", "creatividad"],
+    "upright": "Manifestación, ingenio, poder y capacidad de convertir las ideas en realidad.",
+    "reversed": "Manipulación, mala planificación, potencial desaprovechado y mal uso de las habilidades."
+  },
+  {
+    "id": "the-high-priestess",
+    "name": "La Sacerdotisa",
+    "arcana": "major",
+    "number": 2,
+    "keywords": ["intuición", "misterio", "sabiduría interior"],
+    "upright": "Intuición, conocimiento oculto, calma interior y atención a la voz del subconsciente.",
+    "reversed": "Secretos, desconexión de la intuición, confusión y información que se oculta o se ignora."
+  },
+  {
+    "id": "the-empress",
+    "name": "La Emperatriz",
+    "arcana": "major",
+    "number": 3,
+    "keywords": ["fertilidad", "abundancia", "cuidado"],
+    "upright": "Abundancia, creatividad, sensualidad, nutrición y conexión con la naturaleza y el cuidado de los demás.",
+    "reversed": "Dependencia, bloqueo creativo, descuido de uno mismo y sobreprotección."
+  },
+  {
+    "id": "the-emperor",
+    "name": "El Emperador",
+    "arcana": "major",
+    "number": 4,
+    "keywords": ["autoridad", "estructura", "estabilidad"],
+    "upright": "Autoridad, liderazgo, orden, estabilidad y una base sólida construida con disciplina.",
+    "reversed": "Rigidez, tiranía, exceso de control, falta de disciplina o abuso de poder."
+  },
+  {
+    "id": "the-hierophant",
+    "name": "El Sumo Sacerdote",
+    "arcana": "major",
+    "number": 5,
+    "keywords": ["tradición", "guía espiritual", "conformidad"],
+    "upright": "Tradición, enseñanza, instituciones, valores compartidos y búsqueda de guía espiritual o de un mentor.",
+    "reversed": "Rebeldía, rechazo de las normas, dogmatismo y cuestionamiento de las creencias heredadas."
+  },
+  {
+    "id": "the-lovers",
+    "name": "Los Enamorados",
+    "arcana": "major",
+    "number": 6,
+    "keywords": ["amor", "elección", "armonía"],
+    "upright": "Amor, unión, armonía, alineación de valores y decisiones importantes tomadas desde el corazón.",
+    "reversed": "Desequilibrio, desarmonía, indecisión, valores enfrentados y relaciones desconectadas."
+  },
+  {
+    "id": "the-chariot",
+    "name": "El Carro",
+    "arcana": "major",
+    "number": 7,
+    "keywords": ["determinación", "control", "victoria"],
+    "upright": "Determinación, voluntad firme, avance y victoria lograda mediante el autocontrol y el enfoque.",
+    "reversed": "Falta de dirección, agresividad, pérdida de control y obstáculos que frenan el avance."
+  },
+  {
+    "id": "strength",
+    "name": "La Fuerza",
+    "arcana": "major",
+    "number": 8,
+    "keywords": ["coraje", "paciencia", "compasión"],
+    "upright": "Fortaleza interior, coraje, paciencia, compasión y dominio de los impulsos con suavidad.",
+    "reversed": "Inseguridad, debilidad, duda de uno mismo y descontrol emocional."
+  },
+  {
+    "id": "the-hermit",
+    "name": "El Ermitaño",
+    "arcana": "major",
+    "number": 9,
+    "keywords": ["introspección", "soledad", "búsqueda interior"],
+    "upright": "Introspección, retiro voluntario, búsqueda de la verdad interior y sabiduría que surge del silencio.",
+    "reversed": "Aislamiento excesivo, soledad no deseada, rechazo de consejo y retraimiento."
+  },
+  {
+    "id": "wheel-of-fortune",
+    "name": "La Rueda de la Fortuna",
+    "arcana": "major",
+    "number": 10,
+    "keywords": ["ciclos", "destino", "cambio"],
+    "upright": "Ciclos de la vida, cambios de suerte, destino, oportunidades y puntos de inflexión.",
+    "reversed": "Mala suerte, resistencia al cambio, retrasos y sensación de falta de control sobre los acontecimientos."
+  },
+  {
+    "id": "justice",
+    "name": "La Justicia",
+    "arcana": "major",
+    "number": 11,
+    "keywords": ["equidad", "verdad", "causa y efecto"],
+    "upright": "Justicia, equidad, verdad, responsabilidad y consecuencias de las propias acciones.",
+    "reversed": "Injusticia, deshonestidad, falta de responsabilidad y evasión de las consecuencias."
+  },
+  {
+    "id": "the-hanged-man",
+    "name": "El Colgado",
+    "arcana": "major",
+    "number": 12,
+    "keywords": ["pausa", "rendición", "nueva perspectiva"],
+    "upright": "Pausa, entrega, sacrificio consciente y una nueva perspectiva que surge al soltar el control.",
+    "reversed": "Estancamiento, resistencia, sacrificios inútiles y demora por miedo a soltar."
+  },
+  {
+    "id": "death",
+    "name": "La Muerte",
+    "arcana": "major",
+    "number": 13,
+    "keywords": ["transformación", "final", "renovación"],
+    "upright": "Final de un ciclo, transformación profunda, transición y renovación que abre paso a algo nuevo.",
+    "reversed": "Resistencia al cambio, apego al pasado, estancamiento y dificultad para cerrar etapas."
+  },
+  {
+    "id": "temperance",
+    "name": "La Templanza",
+    "arcana": "major",
+    "number": 14,
+    "keywords": ["equilibrio", "moderación", "paciencia"],
+    "upright": "Equilibrio, moderación, armonía, paciencia y integración de los opuestos.",
+    "reversed": "Desequilibrio, exceso, impaciencia y falta de armonía a largo plazo."
+  },
+  {
+    "id": "the-devil",
+    "name": "El Diablo",
+    "arcana": "major",
+    "number": 15,
+    "keywords": ["ataduras", "adicción", "materialismo"],
+    "upright": "Ataduras, adicciones, apego a lo material, sombra personal y patrones que limitan la libertad.",
+    "reversed": "Liberación, ruptura de cadenas, recuperación del poder personal y toma de conciencia de las dependencias."
+  },
+  {
+    "id": "the-tower",
+    "name": "La Torre",
+    "arcana": "major",
+    "number": 16,
+    "keywords": ["caos", "ruptura", "revelación"],
+    "upright": "Cambio repentino, caída de estructuras falsas, caos y revelaciones que liberan.",
+    "reversed": "Miedo al cambio, evasión de un desastre inevitable y resistencia a que caiga lo que ya no sirve."
+  },
+  {
+    "id": "the-star",
+    "name": "La Estrella",
+    "arcana": "major",
+    "number": 17,
+    "keywords": ["esperanza", "inspiración", "sanación"],
+    "upright": "Esperanza, fe, inspiración, serenidad y renovación tras un periodo difícil.",
+    "reversed": "Desesperanza, desconfianza, desconexión y pérdida de la fe."
+  },
+  {
+    "id": "the-moon",
+    "name": "La Luna",
+    "arcana": "major",
+    "number": 18,
+    "keywords": ["ilusión", "subconsciente", "incertidumbre"],
+    "upright": "Ilusión, intuición, miedos ocultos, sueños y situaciones poco claras que exigen confiar en el instinto.",
+    "reversed": "Confusión que se disipa, verdades que salen a la luz, miedos superados o engaños revelados."
+  },
+  {
+    "id": "the-sun",
+    "name": "El Sol",
+    "arcana": "major",
+    "number": 19,
+    "keywords": ["alegría", "éxito", "vitalidad"],
+    "upright": "Alegría, éxito, claridad, vitalidad y optimismo.",
+    "reversed": "Optimismo excesivo, alegría pasajera, éxito retrasado y entusiasmo apagado."
+  },
+  {
+    "id": "judgement",
+    "name": "El Juicio",
+    "arcana": "major",
+    "number": 20,
+    "keywords": ["renacimiento", "llamada interior", "perdón"],
+    "upright": "Renacimiento, evaluación honesta, perdón y respuesta a un llamado interior de cambio.",
+    "reversed": "Autocrítica excesiva, duda, evasión del balance personal y dificultad para perdonar."
+  },
+  {
+    "id": "the-world",
+    "name": "El Mundo",
+    "arcana": "major",
+    "number": 21,
+    "keywords": ["plenitud", "culminación", "integración"],
+    "upright": "Plenitud, culminación de un ciclo, logro, integración y sensación de totalidad.",
+    "reversed": "Asuntos sin terminar, falta de cierre, estancamiento a un paso de la meta."
+  }
+]
