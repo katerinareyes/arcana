@@ -1,9 +1,10 @@
 import { useState } from "react";
 import Header from "../components/common/Header";
 import ReadingForm from "../components/reading/ReadingForm";
-import ReadingSpread from "../components/reading/readingSpread";
+import ReadingSpread from "../components/reading/ReadingSpread";
 
 import type { ReadingCardData } from "../types/tarot";
+import type { ReadingFormData } from "../types/reading";
 import { drawReading } from "../services/readingsService";
 
 
@@ -12,13 +13,13 @@ function HomePage() {
     const [isLoading, setIsLoading] = useState(false);
     const [error, setError] = useState<string | null>(null);
 
-    async function handleReadingSubmit() {
+    async function handleReadingSubmit(readingFormData: ReadingFormData) {
         setIsLoading(true);
         setError(null);
         setCards(null);
 
         try {
-            const readingCards = await drawReading();
+            const readingCards = await drawReading(readingFormData);
             setCards(readingCards);
 
         } catch (error) {
