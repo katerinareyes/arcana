@@ -1,13 +1,8 @@
-import type { ReadingCardData } from "../types/tarot";
-import type { ReadingFormData } from "../types/reading";
+import type { ReadingFormData, ReadingResponseData } from "../types/reading";
 
 const API_URL = import.meta.env.VITE_API_URL;
 
-interface DrawReadingResponse {
-    cards: ReadingCardData[];
-}
-
-export async function drawReading(readingFormData: ReadingFormData): Promise<ReadingCardData[]> {
+export async function drawReading(readingFormData: ReadingFormData): Promise<ReadingResponseData> {
     const response = await fetch(`${API_URL}/readings/draw`,
         {
             method: 'POST',
@@ -22,7 +17,7 @@ export async function drawReading(readingFormData: ReadingFormData): Promise<Rea
         throw new Error(`Error al obtener la lectura: ${response.status}`);
     }
 
-    const data: DrawReadingResponse = await response.json();
+    const data: ReadingResponseData = await response.json();
 
-    return data.cards;
+    return data;
 }
