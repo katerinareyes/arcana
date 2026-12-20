@@ -1,6 +1,6 @@
 function CardBack() {
   return (
-    <div className="aspect-[2/3] w-full rounded-xl border-2 border-[#b99a65] bg-[#241812] p-3 shadow-lg">
+    <div className="aspect-[2/3] w-full rounded-xl border-2 border-[#b99a65] bg-[#49252D] p-3 shadow-lg">
 
       <div className="flex h-full items-center justify-center rounded-lg border border-[#b99a65]/60">
 

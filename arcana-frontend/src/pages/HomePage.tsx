@@ -1,19 +1,42 @@
+import { useState } from "react";
 import Header from "../components/common/Header";
 import ReadingForm from "../components/reading/ReadingForm";
+import ReadingSpread from "../components/reading/readingSpread";
 
-import type { ReadingFormData } from "../types/reading";
+import type { ReadingCardData } from "../types/tarot";
+import { drawReading } from "../services/readingsService";
 
 
 function HomePage() {
+    const [cards, setCards] = useState<ReadingCardData[] | null>(null);
+    const [isLoading, setIsLoading] = useState(false);
+    const [error, setError] = useState<string | null>(null);
 
-    function handleReadingSubmit(data: ReadingFormData) {
-        console.log('Datos de la lectura: ', data);
+    async function handleReadingSubmit() {
+        setIsLoading(true);
+        setError(null);
+        setCards(null);
+
+        try {
+            const readingCards = await drawReading();
+            setCards(readingCards);
+
+        } catch (error) {
+            if (error instanceof Error) {
+                setError(error.message);
+            } else {
+                setError('Ocurrió un error al realizar la lectura.');
+            }
+
+        } finally {
+            setIsLoading(false);
+        }
     }
 
     return (
         <main className="min-h-screen bg-[#211A1B] text-[#e8dcc5]">
 
-           <Header/>
+            <Header />
 
             <section className="max-w-3xl mx-auto px-6 py-20 text-center">
                 <p className="text-sm tracking-[0.3em] text-[#b99a65] mb-6">
@@ -32,8 +55,22 @@ function HomePage() {
                     a través de una lectura de tarot.
                 </p>
 
-                <ReadingForm onSubmit={handleReadingSubmit}/>
+                <ReadingForm
+                    onSubmit={handleReadingSubmit}
+                    isLoading={isLoading}
+                />
 
+                {error && (
+                    <p className="mt-6 text-red-400">
+                        {error}
+                    </p>
+                )}
+
+                {cards && (
+                    <div className="mt-20">
+                        <ReadingSpread cards={cards} />
+                    </div>
+                )}
             </section>
         </main>
     );

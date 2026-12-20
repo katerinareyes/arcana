@@ -3,11 +3,14 @@ import type { SubmitEvent } from "react";
 import type { ReadingFormData } from "../../types/reading";
 
 interface ReadingFormProps {
-    onSubmit: (data: ReadingFormData) => void;
+    onSubmit: (data: ReadingFormData) => void | Promise<void>;
+    isLoading?: boolean;
 }
 
-function ReadingForm(props: ReadingFormProps) {
-    const onSubmit = props.onSubmit;
+function ReadingForm({
+    onSubmit,
+    isLoading = false,
+}: ReadingFormProps) {
 
     const [name, setName] = useState('');
     const [birth, setBirth] = useState('');
@@ -78,9 +81,10 @@ function ReadingForm(props: ReadingFormProps) {
 
             <button
                 type="submit"
-                className="w-full bg-[#9b7745] hover:bg-[#b08c57] text-[#17120f] font-semibold tracking-wider py-4 rounded-md transition-colors"
+                disabled={isLoading}
+                className="w-full bg-[#9b7745] hover:bg-[#b08c57] text-[#17120f] font-semibold tracking-wider py-4 rounded-md transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
             >
-                COMENZAR MI LECTURA
+                {isLoading ? 'CONSULTANDO LAS CARTAS...' : 'COMENZAR MI LECTURA'}
             </button>
         </form>
     )
