@@ -2,9 +2,16 @@ import { Injectable, InternalServerErrorException } from '@nestjs/common';
 import { CardsService } from '../cards/cards.service.js';
 import { ReadingCard, ReadingPosition, CardOrientation } from './interfaces/reading-card.interface.js';
 
+import { AiService } from '../ai/ai.service.js';
+import { DrawReadingDto } from './dto/draw-reading.dto.js';
+import type { ReadingResponse } from './interfaces/reading-response.interface.js';
+
 @Injectable()
 export class ReadingsService {
-    constructor(private readonly cardsService: CardsService) { }
+    constructor(
+        private readonly cardsService: CardsService,
+        private readonly aiService: AiService
+    ) { };
 
     drawCards(): ReadingCard[] {
         const cards = this.cardsService.findAll();
@@ -42,5 +49,20 @@ export class ReadingsService {
         }
 
         return readingCards;
+    };
+
+    async createReading(dto: DrawReadingDto): Promise<ReadingResponse> {
+        const cards = this.drawCards();
+
+        const interpretation = await this.aiService.interpretReading({
+            cards,
+            name: dto.name,
+            question: dto.question,
+        });
+
+        return {
+            cards,
+            interpretation
+        };
     }
 }

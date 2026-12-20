@@ -8,11 +8,7 @@ export class ReadingsController {
     constructor(private readonly readingService: ReadingsService) { }
 
     @Post('draw')
-    drawCards(@Body() drawReadingDto: DrawReadingDto): ReadingResponse {
-        const cards = this.readingService.drawCards();
-        return {
-            cards,
-            interpretation: null,
-        };
+    async drawCards(@Body() drawReadingDto: DrawReadingDto): Promise<ReadingResponse> {
+        return this.readingService.createReading(drawReadingDto);
     }
 }
