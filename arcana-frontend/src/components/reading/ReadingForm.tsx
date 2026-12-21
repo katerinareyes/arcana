@@ -13,7 +13,6 @@ function ReadingForm({
 }: ReadingFormProps) {
 
     const [name, setName] = useState('');
-    const [birth, setBirth] = useState('');
     const [question, setQuestion] = useState('');
 
     function handleSubmit(event: SubmitEvent) {
@@ -21,7 +20,6 @@ function ReadingForm({
 
         const formData: ReadingFormData = {
             name,
-            birth,
             question,
         };
 
@@ -47,22 +45,6 @@ function ReadingForm({
                     className="w-full bg-[#241c17] border border-[#8c7048]/50 rounded-md px-4 py-3 outline-none focus:border-[#c5a46b]"
                 />
             </div>
-
-            <div>
-                <label>
-                    Fecha de nacimiento
-                </label>
-
-                <input
-                    type="date"
-                    required
-                    max={new Date().toISOString().split('T')[0]}
-                    value={birth}
-                    onChange={(event) => setBirth(event.target.value)}
-                    className="w-full bg-[#241c17] border border-[#8c7048]/50 rounded-md px-4 py-3 outline-none focus:border-[#c5a46b]"
-                />
-            </div>
-
             <div>
                 <label>
                     ¿Hay algo que quieras preguntar?

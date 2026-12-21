@@ -2,7 +2,6 @@ import type { ReadingPosition, ReadingCardData } from './tarot.js';
 
 export interface ReadingFormData {
     name: string;
-    birth: string;
     question: string;
 }
 

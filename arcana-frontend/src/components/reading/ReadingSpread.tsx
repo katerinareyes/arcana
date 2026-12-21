@@ -14,12 +14,9 @@ function ReadingSpread({ cards }: ReadingSpreadProps) {
     };
 
     return (
-        <section className="w-full max-w-3xl mx-auto">
-            <h2 className="mb-8 text-center font-serif text-2xl text-[#d5b77e]">
-                Tu lectura de tarot
-            </h2>
-
-            <div className="grid grid-cols-3 gap-4">
+        <section className="w-full max-w-9/10 mx-auto pb-8">
+        
+            <div className="grid grid-cols-3 gap-7">
                 {cards.map((readingCard, index) => (
                     <div key={readingCard.position}>
                         <p className="mb-3 text-center text-sm tracking-wider text-[#bba987]">

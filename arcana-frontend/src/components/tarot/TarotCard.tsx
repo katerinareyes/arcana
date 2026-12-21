@@ -30,7 +30,7 @@ function TarotCard({
                 y: 0,
             }}
             transition={{
-                duration: 0.6,
+                duration: 0.8,
                 delay,
             }}
         >
@@ -65,7 +65,7 @@ function TarotCard({
                         backfaceVisibility: 'hidden',
                     }}
                 >
-                    <div className="h-full w-full overflow-hidden rounded-xl border-2 border-[#b99a65] shadow-lg">
+                    <div className="h-full w-full overflow-hidden rounded-lg border-2 border-[#b99a65] bg-[#b99a65] shadow-lg">
                         <img
                             src={`/public/tarot_images/${card.id}.svg`}
                             alt={card.name}

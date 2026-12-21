@@ -1,26 +1,23 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import Header from "../components/common/Header";
 import ReadingForm from "../components/reading/ReadingForm";
-import ReadingSpread from "../components/reading/ReadingSpread";
-
-import type { ReadingResponseData } from "../types/reading";
 import type { ReadingFormData } from "../types/reading";
 import { drawReading } from "../services/readingsService";
 
 
 function HomePage() {
-    const [reading, setReading] = useState<ReadingResponseData | null>(null);
+    const navigate = useNavigate();
     const [isLoading, setIsLoading] = useState(false);
     const [error, setError] = useState<string | null>(null);
 
     async function handleReadingSubmit(data: ReadingFormData) {
         setIsLoading(true);
         setError(null);
-        setReading(null);
 
         try {
             const result = await drawReading(data);
-            setReading(result);
+            navigate('/reading', { state: { reading: result } });
 
         } catch (error) {
             if (error instanceof Error) {
@@ -67,63 +64,6 @@ function HomePage() {
                     </p>
                 )}
 
-                {reading && (
-                    <div className="mt-20 space-y-12">
-                        <ReadingSpread cards={reading.cards} />
-
-                        {reading.interpretation && (
-                            <section className="max-w-2xl mx-auto text-left space-y-8">
-                                <div>
-                                    <h2 className="font-serif text-2xl text-[#d5b77e] mb-4">
-                                        El mensaje de las cartas
-                                    </h2>
-
-                                    <p className="text-[#bba987] leading-relaxed">
-                                        {reading.interpretation.introduction}
-                                    </p>
-                                </div>
-
-                                <div className="space-y-6">
-                                    {reading.interpretation.cardInterpretations.map((item) => (
-                                        <article key={item.position}>
-                                            <h3 className="font-serif text-xl text-[#d5b77e] mb-2">
-                                                {item.position === 'past'
-                                                    ? 'Pasado'
-                                                    : item.position === 'present'
-                                                        ? 'Presente'
-                                                        : 'Futuro'}
-                                            </h3>
-
-                                            <p className="text-[#bba987] leading-relaxed">
-                                                {item.text}
-                                            </p>
-                                        </article>
-                                    ))}
-                                </div>
-
-                                <div>
-                                    <h3 className="font-serif text-xl text-[#d5b77e] mb-3">
-                                        La conexión entre las cartas
-                                    </h3>
-
-                                    <p className="text-[#bba987] leading-relaxed">
-                                        {reading.interpretation.synthesis}
-                                    </p>
-                                </div>
-
-                                <div className="border-t border-[#8c7048]/40 pt-6">
-                                    <h3 className="font-serif text-xl text-[#d5b77e] mb-3">
-                                        Consejo final
-                                    </h3>
-
-                                    <p className="text-[#bba987] leading-relaxed">
-                                        {reading.interpretation.advice}
-                                    </p>
-                                </div>
-                            </section>
-                        )}
-                    </div>
-                )}
             </section>
         </main>
     );

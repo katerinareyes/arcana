@@ -1,5 +1,4 @@
 import {
-    IsDateString,
     IsNotEmpty,
     IsOptional,
     IsString,
@@ -11,8 +10,6 @@ export class DrawReadingDto {
     @IsNotEmpty()
     @MaxLength(80)
     name: string;
-
-    birthDate: string;
 
     @IsOptional()
     @IsString()
